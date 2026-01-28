@@ -1,0 +1,283 @@
+
+[
+  {
+    "device_name": "PC0",
+    "device_type": "PC",
+    "ip_address": "192.168.1.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:20+01:00"
+  },
+  {
+    "device_name": "PC1",
+    "device_type": "PC",
+    "ip_address": "192.168.1.3",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:20+01:00"
+  },
+  {
+    "device_name": "Laptop0",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.4",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Laptop1",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.5",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Laptop2",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.6",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Printer0",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.34",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Printer1",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.35",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Server0",
+    "device_type": "Server",
+    "ip_address": "192.168.1.36",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "PC0(1)",
+    "device_type": "PC",
+    "ip_address": "192.168.2.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:21+01:00"
+  },
+  {
+    "device_name": "Server1",
+    "device_type": "Server",
+    "ip_address": "192.168.2.67",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:30:22+01:00"
+  },
+  {
+    "device_name": "PC0",
+    "device_type": "PC",
+    "ip_address": "192.168.1.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "PC1",
+    "device_type": "PC",
+    "ip_address": "192.168.1.3",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "Laptop0",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.4",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "Laptop1",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.5",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "Laptop2",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.6",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "Printer0",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.34",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:05+01:00"
+  },
+  {
+    "device_name": "Printer1",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.35",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:06+01:00"
+  },
+  {
+    "device_name": "Server0",
+    "device_type": "Server",
+    "ip_address": "192.168.1.36",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:06+01:00"
+  },
+  {
+    "device_name": "PC0(1)",
+    "device_type": "PC",
+    "ip_address": "192.168.2.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:06+01:00"
+  },
+  {
+    "device_name": "Server1",
+    "device_type": "Server",
+    "ip_address": "192.168.2.67",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:32:06+01:00"
+  },
+  {
+    "device_name": "PC0",
+    "device_type": "PC",
+    "ip_address": "192.168.1.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:46+01:00"
+  },
+  {
+    "device_name": "PC1",
+    "device_type": "PC",
+    "ip_address": "192.168.1.3",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:46+01:00"
+  },
+  {
+    "device_name": "Laptop0",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.4",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Laptop1",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.5",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Laptop2",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.6",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Printer0",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.34",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Printer1",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.35",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Server0",
+    "device_type": "Server",
+    "ip_address": "192.168.1.36",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "PC0(1)",
+    "device_type": "PC",
+    "ip_address": "192.168.2.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:47+01:00"
+  },
+  {
+    "device_name": "Server1",
+    "device_type": "Server",
+    "ip_address": "192.168.2.67",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:34:48+01:00"
+  },
+  {
+    "device_name": "PC0",
+    "device_type": "PC",
+    "ip_address": "192.168.1.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:27+01:00"
+  },
+  {
+    "device_name": "PC1",
+    "device_type": "PC",
+    "ip_address": "192.168.1.3",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:27+01:00"
+  },
+  {
+    "device_name": "Laptop0",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.4",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:27+01:00"
+  },
+  {
+    "device_name": "Laptop1",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.5",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "Laptop2",
+    "device_type": "Laptop",
+    "ip_address": "192.168.1.6",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "Printer0",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.34",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "Printer1",
+    "device_type": "Printer",
+    "ip_address": "192.168.1.35",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "Server0",
+    "device_type": "Server",
+    "ip_address": "192.168.1.36",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "PC0(1)",
+    "device_type": "PC",
+    "ip_address": "192.168.2.2",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  },
+  {
+    "device_name": "Server1",
+    "device_type": "Server",
+    "ip_address": "192.168.2.67",
+    "routing_type": "RIP v2",
+    "timestamp": "2026-01-28T12:46:28+01:00"
+  }
+]
